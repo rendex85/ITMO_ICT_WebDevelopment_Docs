@@ -1,0 +1,2144 @@
+<!DOCTYPE html><html lang="ru" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Документация к лабораторным работам по дисциплине «Веб-программирование» ИТМО 2025–2026">
+      
+      
+      
+      
+        <link rel="prev" href="../assignment/">
+      
+      
+        <link rel="next" href="../practice2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Практика 2.1 - Веб-программирование. Лабораторные работы.</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no21" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Лабораторные работы." class="md-header__button md-logo" aria-label="Веб-программирование. Лабораторные работы." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Лабораторные работы.
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Практика 2.1
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Лабораторные работы." class="md-nav__button md-logo" aria-label="Веб-программирование. Лабораторные работы." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Веб-программирование. Лабораторные работы.
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Сдача работ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Сдача работ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../submission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Порядок сдачи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../submission/mkdocs-deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Документация и деплой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1. Сокеты
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1. Сокеты
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теория
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Примеры реализации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2. Django
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2. Django
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.1
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#django-web-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Django Web framework. Установка. Реализация первого приложения.
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Установка Django
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Установка Django">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Через командную строку
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-pycharm-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Через PyCharm Professional
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 Через PyCharm Professional">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Архитектура проекта Django
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Модели данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Модели данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Основы моделей
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Типы полей
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2 Типы полей">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поле choices (поле выбора)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Отношения между моделями
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3 Отношения между моделями">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-foreignkey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Один-ко-многим (ForeignKey)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-manytomanyfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Многие-ко-многим (ManyToManyField)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Миграции
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.4 Миграции">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 2.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 2.2
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Админ-панель
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Админ-панель">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 3
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-views" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Контроллеры (Views)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Контроллеры (Views)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 4
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-urls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Адресация (URLs)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Адресация (URLs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 5
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3. Django REST Framework
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3. Django REST Framework
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab3/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab3/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab3/practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4. Vue.js
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4. Vue.js
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теория
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#django-web-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Django Web framework. Установка. Реализация первого приложения.
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Установка Django
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Установка Django">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Через командную строку
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-pycharm-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Через PyCharm Professional
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 Через PyCharm Professional">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Архитектура проекта Django
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Модели данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Модели данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Основы моделей
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Типы полей
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2 Типы полей">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поле choices (поле выбора)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Отношения между моделями
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3 Отношения между моделями">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-foreignkey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Один-ко-многим (ForeignKey)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-manytomanyfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Многие-ко-многим (ManyToManyField)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Миграции
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.4 Миграции">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 2.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 2.2
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Админ-панель
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Админ-панель">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 3
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-views" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Контроллеры (Views)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Контроллеры (Views)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 4
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-urls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Адресация (URLs)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Адресация (URLs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Практическое задание 5
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no21">Практическое занятие №2.1<a class="headerlink" href="#no21" title="Permanent link">¶</a></h1>
+<h2 id="django-web-framework">Django Web framework. Установка. Реализация первого приложения.<a class="headerlink" href="#django-web-framework" title="Permanent link">¶</a></h2>
+<hr>
+<h2 id="1-django">1. Установка Django<a class="headerlink" href="#1-django" title="Permanent link">¶</a></h2>
+<p>Django — веб-фреймворк на Python. Перед установкой самого Django необходимо создать виртуальное окружение — изолированную среду Python, в которой зависимости проекта не пересекаются с системными пакетами.</p>
+<p>Установка возможна двумя способами: через командную строку или средствами PyCharm Professional.</p>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/install/">Официальное руководство по установке Django</a></li>
+<li><a href="https://docs.python.org/3/library/venv.html">Python — документация по модулю venv</a></li>
+</ul>
+<h3 id="11">1.1 Через командную строку<a class="headerlink" href="#11" title="Permanent link">¶</a></h3>
+<p>Создайте папку для проекта и перейдите в неё. Создайте виртуальное окружение:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>py -m venv tutorial-env
+</span></code></pre></div>
+<p>В результате создаётся каталог <code>tutorial-env</code> с копией интерпретатора Python, стандартной библиотекой и вспомогательными файлами.</p>
+<p>Активируйте окружение:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>tutorial-env\Scripts\activate.bat
+</span></code></pre></div>
+<p>После активации приглашение оболочки изменится — это означает, что все команды <code>python</code> и <code>pip</code> теперь работают в изолированной среде. Выход из Python: <code>Ctrl+Z</code>.</p>
+<p>Установите Django и создайте проект:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>pip install django
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>django-admin startproject blogfspo
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>cd blogfspo
+</span></code></pre></div>
+<p>Создайте приложение:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>python manage.py startapp blog
+</span></code></pre></div>
+<p>Папка приложения <code>blog</code> появится внутри папки проекта. Таких приложений в одном проекте может быть несколько — каждое отвечает за изолированную часть функциональности (авторизация, оплата и т.п.) и может переноситься между проектами.</p>
+<h3 id="12-pycharm-professional">1.2 Через PyCharm Professional<a class="headerlink" href="#12-pycharm-professional" title="Permanent link">¶</a></h3>
+<p>Запустите PyCharm, выберите <code>File → New Project</code>, тип проекта — Django, укажите папку. Виртуальное окружение <code>venv</code> создаётся автоматически.</p>
+<p>Для открытия существующего проекта: запустить PyCharm и открыть папку проекта.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image1.png" data-desc-position="bottom"><img alt="Открытие проекта в PyCharm" src="../img/practice1/image1.png"></a></p>
+<p>Создание нового Django-проекта через <code>File → New Project</code>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image3.png" data-desc-position="bottom"><img alt="Создание Django-проекта в PyCharm" src="../img/practice1/image3.png"></a></p>
+<p>Папка проекта (<code>blogfspo</code>) является контейнером всех файлов. Внутри неё — дочерняя папка с тем же именем, содержащая настройки проекта (<code>settings.py</code> и другие).</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image7.png" data-desc-position="bottom"><img alt="Структура проекта" src="../img/practice1/image7.png"></a></p>
+<p>После создания приложения <code>blog</code> структура выглядит так:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image2.png" data-desc-position="bottom"><img alt="Структура приложения blog" src="../img/practice1/image2.png"></a></p>
+<h4 id="1">Практическое задание 1<a class="headerlink" href="#1" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 1</p>
+<p>Установите Django любым доступным способом.</p>
+<ul>
+<li>Имя проекта: <code>django_project_фамилия</code></li>
+<li>Имя приложения: <code>project_first_app</code></li>
+</ul>
+</div>
+<hr>
+<h2 id="2-django">2. Архитектура проекта Django<a class="headerlink" href="#2-django" title="Permanent link">¶</a></h2>
+<p>Django реализует паттерн MVT (Model – View – Template) — это вариант классического MVC, адаптированный под веб.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image4.png" data-desc-position="bottom"><img alt="Рисунок 1. Файловая архитектура Django (стандартная)" src="../img/practice1/image4.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>Компонент</th>
+<th>Файл</th>
+<th>Роль</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>URLs</strong></td>
+<td><code>urls.py</code></td>
+<td>Маршрутизация: перенаправляет HTTP-запрос в нужное представление по URL. Может извлекать параметры из URL и передавать их в функцию.</td>
+</tr>
+<tr>
+<td><strong>View</strong></td>
+<td><code>views.py</code></td>
+<td>Обработчик запроса. Получает <code>HttpRequest</code>, обращается к модели за данными, возвращает <code>HttpResponse</code> (обычно рендеря шаблон).</td>
+</tr>
+<tr>
+<td><strong>Model</strong></td>
+<td><code>models.py</code></td>
+<td>Описание структуры данных. Предоставляет ORM-механизмы для добавления, изменения, удаления и выборки из БД.</td>
+</tr>
+<tr>
+<td><strong>Template</strong></td>
+<td><code>templates/</code></td>
+<td>HTML-шаблон с полями для подстановки данных. View заполняет его данными из модели и отдаёт клиенту.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/intro/overview/">Django overview — как работает Django изнутри</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/urls/">Полный жизненный цикл запроса в Django</a></li>
+</ul>
+<hr>
+<h2 id="3">3. Модели данных<a class="headerlink" href="#3" title="Permanent link">¶</a></h2>
+<h3 id="31">3.1 Основы моделей<a class="headerlink" href="#31" title="Permanent link">¶</a></h3>
+<p>Модели отображают информацию о данных, с которыми работает приложение. Они содержат поля и поведение данных. Обычно одна модель соответствует одной таблице в базе данных.</p>
+<p>Ключевые принципы:</p>
+<ul>
+<li>Каждая модель — это класс, унаследованный от <code>django.db.models.Model</code>.</li>
+<li>Атрибут модели — это поле в базе данных.</li>
+<li>Django автоматически генерирует SQL для создания таблиц.</li>
+</ul>
+<p>Для описания моделей открывается файл <code>models.py</code> приложения. Пример простой модели:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Owner</span><span class="p">(</span><span class="n">models</span><span class="o">.</span><span class="n">Model</span><span class="p">):</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="n">first_name</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>  <span class="c1"># (2)!</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    <span class="n">last_name</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+</span></code></pre></div>
+<ol>
+<li>Наследование от <code>models.Model</code> — единственное, что превращает обычный Python-класс в модель Django: оно подключает ORM (сохранение, выборку, удаление объектов) и механизм миграций.</li>
+<li><code>CharField</code> требует указания <code>max_length</code> всегда, даже на SQLite, где длина строки не проверяется на уровне базы данных — Django использует это значение для валидации форм и для генерации схемы в СУБД, где ограничение фактически соблюдается (например, в PostgreSQL, MySQL).</li>
+</ol>
+<p><code>first_name</code> и <code>last_name</code> — поля модели. Django создаст для неё такую таблицу (синтаксис PostgreSQL):</p>
+<div class="language-sql highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">myapp_owner</span><span class="w"> </span><span class="p">(</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="ss">"id"</span><span class="w">         </span><span class="nb">serial</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="p">,</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="ss">"first_name"</span><span class="w"> </span><span class="nb">varchar</span><span class="p">(</span><span class="mi">50</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="ss">"last_name"</span><span class="w">  </span><span class="nb">varchar</span><span class="p">(</span><span class="mi">50</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="p">);</span>
+</span></code></pre></div>
+<div class="admonition info">
+<p class="admonition-title">Важно</p>
+<ul>
+<li>Имя таблицы <code>myapp_owner</code> формируется автоматически из имени приложения и модели. Его можно переопределить через <code>Meta.db_table</code>.</li>
+<li>Поле первичного ключа <code>id</code> создаётся автоматически, но тоже может быть переопределено.</li>
+</ul>
+</div>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/db/models/">Django Models — введение</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/models/options/#table-names">Названия таблиц</a></li>
+</ul>
+<h3 id="32">3.2 Типы полей<a class="headerlink" href="#32" title="Permanent link">¶</a></h3>
+<p>Каждое поле модели должно быть экземпляром соответствующего класса поля (<code>Field</code>). Тип поля определяет:</p>
+<ul>
+<li>тип колонки в базе данных (<code>VARCHAR</code>, <code>INT</code>, <code>DATE</code> и т.п.);</li>
+<li>виджет формы по умолчанию;</li>
+<li>правила валидации.</li>
+</ul>
+<p>Наиболее часто используемые типы:</p>
+<table>
+<thead>
+<tr>
+<th>Тип поля</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CharField(max_length=N)</code></td>
+<td>Строка ограниченной длины</td>
+</tr>
+<tr>
+<td><code>TextField()</code></td>
+<td>Длинный текст</td>
+</tr>
+<tr>
+<td><code>IntegerField()</code></td>
+<td>Целое число</td>
+</tr>
+<tr>
+<td><code>FloatField()</code></td>
+<td>Число с плавающей точкой</td>
+</tr>
+<tr>
+<td><code>BooleanField()</code></td>
+<td>Булево значение</td>
+</tr>
+<tr>
+<td><code>DateField()</code></td>
+<td>Дата</td>
+</tr>
+<tr>
+<td><code>DateTimeField()</code></td>
+<td>Дата и время</td>
+</tr>
+<tr>
+<td><code>EmailField()</code></td>
+<td>Email (с валидацией)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/models/fields/#model-field-types">Полный справочник типов полей</a></li>
+</ul>
+<h4 id="choices">Поле choices (поле выбора)<a class="headerlink" href="#choices" title="Permanent link">¶</a></h4>
+<p>Если поле должно принимать только ограниченный набор значений, используется аргумент <code>choices</code>. Виджет формы при этом превращается в <code>&lt;select&gt;</code>.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Exhibition</span><span class="p">(</span><span class="n">models</span><span class="o">.</span><span class="n">Model</span><span class="p">):</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>    <span class="n">TYPE_EX</span> <span class="o">=</span> <span class="p">(</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>        <span class="p">(</span><span class="s1">'C1'</span><span class="p">,</span> <span class="s1">'CACIB'</span><span class="p">),</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>        <span class="p">(</span><span class="s1">'C2'</span><span class="p">,</span> <span class="s1">'CAC'</span><span class="p">),</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>        <span class="p">(</span><span class="s1">'M'</span><span class="p">,</span>  <span class="s1">'MONO'</span><span class="p">),</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>    <span class="p">)</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>    <span class="n">name_ex</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>    <span class="n">date_b</span>  <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">()</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>    <span class="n">date_c</span>  <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">()</span>
+</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>    <span class="nb">type</span>    <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">choices</span><span class="o">=</span><span class="n">TYPE_EX</span><span class="p">)</span>  <span class="c1"># (2)!</span>
+</span></code></pre></div>
+<ol>
+<li>Кортеж пар <code>(значение_в_бд, отображаемое_значение)</code>. Хранится в столбце <code>type</code> только первый элемент каждой пары.</li>
+<li>Аргумент <code>choices</code> не создаёт отдельный тип столбца — колонка остаётся обычным <code>CharField(max_length=2)</code>. Ограничение работает только на уровне валидации формы и админки: виджет превращается в <code>&lt;select&gt;</code>, а сохранить значение, не входящее в <code>TYPE_EX</code>, напрямую через ORM всё ещё технически возможно.</li>
+</ol>
+<p>Первый элемент каждого кортежа — значение, которое хранится в базе данных; второй — то, что отображается пользователю.</p>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/models/fields/#field-choices">Field.choices</a></li>
+</ul>
+<h3 id="33">3.3 Отношения между моделями<a class="headerlink" href="#33" title="Permanent link">¶</a></h3>
+<h4 id="-foreignkey">Один-ко-многим (ForeignKey)<a class="headerlink" href="#-foreignkey" title="Permanent link">¶</a></h4>
+<p>Для отношения 1:М используется <code>ForeignKey</code>. Пример: у собаки есть один владелец, у владельца — много собак.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">(</span><span class="n">models</span><span class="o">.</span><span class="n">Model</span><span class="p">):</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="n">owner_dog</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ForeignKey</span><span class="p">(</span><span class="n">Owner</span><span class="p">,</span> <span class="n">on_delete</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">CASCADE</span><span class="p">)</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="n">name</span>      <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="n">age</span>       <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">IntegerField</span><span class="p">()</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>    <span class="n">class_dog</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</span></code></pre></div>
+<ol>
+<li><code>ForeignKey</code> хранит в столбце <code>owner_dog_id</code> первичный ключ связанной записи <code>Owner</code> — так реализуется связь 1:М. Параметр <code>on_delete</code> обязателен и задаёт поведение при удалении родительской записи; <code>CASCADE</code> означает, что при удалении владельца все его собаки тоже удалятся.</li>
+</ol>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/models/fields/#foreignkey">ForeignKey</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/db/models/#relationships">Отношения в Django</a></li>
+</ul>
+<h4 id="-manytomanyfield">Многие-ко-многим (ManyToManyField)<a class="headerlink" href="#-manytomanyfield" title="Permanent link">¶</a></h4>
+<p>Для отношения М:М используется <code>ManyToManyField</code>. Django автоматически создаёт промежуточную таблицу.</p>
+<p>Если у промежуточной таблицы есть собственные атрибуты (например, дата регистрации на выставке), её нужно создать вручную через параметр <code>through</code>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Exhibition</span><span class="p">(</span><span class="n">models</span><span class="o">.</span><span class="n">Model</span><span class="p">):</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="n">TYPE_EX</span> <span class="o">=</span> <span class="p">(</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>        <span class="p">(</span><span class="s1">'C1'</span><span class="p">,</span> <span class="s1">'CACIB'</span><span class="p">),</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>        <span class="p">(</span><span class="s1">'C2'</span><span class="p">,</span> <span class="s1">'CAC'</span><span class="p">),</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>        <span class="p">(</span><span class="s1">'M'</span><span class="p">,</span>  <span class="s1">'MONO'</span><span class="p">),</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>    <span class="p">)</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>    <span class="n">name_ex</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="n">date_b</span>  <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">()</span>
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    <span class="n">date_c</span>  <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">()</span>
+</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>    <span class="nb">type</span>    <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">choices</span><span class="o">=</span><span class="n">TYPE_EX</span><span class="p">)</span>
+</span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>    <span class="n">member</span>  <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ManyToManyField</span><span class="p">(</span><span class="n">Dog</span><span class="p">,</span> <span class="n">through</span><span class="o">=</span><span class="s1">'Participate'</span><span class="p">)</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
+</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="k">class</span><span class="w"> </span><span class="nc">Participate</span><span class="p">(</span><span class="n">models</span><span class="o">.</span><span class="n">Model</span><span class="p">):</span>  <span class="c1"># (2)!</span>
+</span><span id="__span-8-14"><a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>    <span class="n">dog</span>        <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ForeignKey</span><span class="p">(</span><span class="n">Dog</span><span class="p">,</span> <span class="n">on_delete</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">CASCADE</span><span class="p">)</span>
+</span><span id="__span-8-15"><a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>    <span class="n">exhibition</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ForeignKey</span><span class="p">(</span><span class="n">Exhibition</span><span class="p">,</span> <span class="n">on_delete</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">CASCADE</span><span class="p">)</span>
+</span><span id="__span-8-16"><a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>    <span class="n">date_reg</span>   <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">()</span>  <span class="c1"># (3)!</span>
+</span></code></pre></div>
+<ol>
+<li>Параметр <code>through</code> отключает автогенерацию промежуточной таблицы: Django ожидает, что она уже описана отдельной моделью, и использует её вместо служебной.</li>
+<li>Ассоциативная сущность — обычная модель с двумя <code>ForeignKey</code> на связываемые модели. Порядок объявления классов значения не имеет: хотя <code>Participate</code> объявлен здесь ниже <code>Exhibition</code>, параметр <code>through='Participate'</code> передан строкой, а не именем класса, и Django разрешает такую ссылку лениво, уже после того как все модели приложения загружены.</li>
+<li>Именно ради этого поля и понадобилась явная промежуточная модель — при автоматическом создании связи М:М собственных атрибутов у неё быть не может.</li>
+</ol>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/models/fields/#manytomanyfield">ManyToManyField</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/db/models/#many-to-many-relationships">Отношения многие-ко-многим</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/db/examples/many_to_many/">Примеры M2M</a></li>
+</ul>
+<h3 id="34">3.4 Миграции<a class="headerlink" href="#34" title="Permanent link">¶</a></h3>
+<p>После описания моделей Django нужно сообщить, что их нужно использовать. Для этого:</p>
+<ol>
+<li>Убедитесь, что приложение добавлено в <code>INSTALLED_APPS</code> в <code>settings.py</code>.</li>
+<li>Создайте файлы миграций:</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>python manage.py makemigrations
+</span></code></pre></div>
+<p>Пример вывода:
+</p><div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Migrations for 'blog':
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>  blog\migrations\0001_initial.py
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>    - Create model Owner
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>    - Create model Dog
+</span></code></pre></div><p></p>
+<ol>
+<li>Примените миграции к базе данных:</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>python manage.py migrate
+</span></code></pre></div>
+<p>Пример вывода:
+</p><div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Operations to perform:
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>  Apply all migrations: admin, auth, blog, contenttypes, sessions
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>Running migrations:
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>  Applying blog.0001_initial... OK
+</span></code></pre></div><p></p>
+<p>По умолчанию Django работает с SQLite — при первом запуске <code>migrate</code> файл базы данных создаётся автоматически. Просматривать содержимое базы можно через <a href="https://sqlitebrowser.org/">DB Browser for SQLite</a>.</p>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/migrations/">Миграции — введение</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/django-admin/">Команды manage.py</a></li>
+</ul>
+<hr>
+<p>Для задания по этой практике используется модель данных об автовладельцах. Схема базы данных:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/practice1/image5.png" data-desc-position="bottom"><img alt="Рисунок 2. Модель данных в проекте" src="../img/practice1/image5.png"></a></p>
+<p>Таблицы и атрибуты именуйте только на латинице. Обратите внимание на внешние ключи, поля выбора и правильное оформление ассоциативной сущности (промежуточной модели).</p>
+<h4 id="21">Практическое задание 2.1<a class="headerlink" href="#21" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 2.1</p>
+<p>В проекте создайте модель данных об автовладельцах в соответствии с рисунком 2.</p>
+</div>
+<p>После создания моделей необходимо выполнить миграции, чтобы Django синхронизировал схему базы данных с кодом.</p>
+<h4 id="22">Практическое задание 2.2<a class="headerlink" href="#22" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 2.2</p>
+<p>Создайте миграции и примените их к базе данных:
+</p><div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>python manage.py makemigrations
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>python manage.py migrate
+</span></code></pre></div><p></p>
+</div>
+<hr>
+<h2 id="4-">4. Админ-панель<a class="headerlink" href="#4-" title="Permanent link">¶</a></h2>
+<p>Django Admin — встроенный интерфейс для управления данными: создание, просмотр, редактирование, удаление записей. Генерируется автоматически на основе моделей.</p>
+<p>Чтобы модель появилась в панели, её нужно зарегистрировать в <code>admin.py</code> приложения:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.contrib</span><span class="w"> </span><span class="kn">import</span> <span class="n">admin</span>
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">CarOwner</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="n">admin</span><span class="o">.</span><span class="n">site</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="n">CarOwner</span><span class="p">)</span>  <span class="c1"># (1)!</span>
+</span></code></pre></div>
+<ol>
+<li><code>admin.site</code> — единственный экземпляр админ-сайта проекта. Регистрация модели строит для неё интерфейс автоматически: список записей, форму добавления и редактирования, поиск — на основе полей модели, без единой строчки HTML.</li>
+</ol>
+<p>Зарегистрировать можно любое количество моделей. После регистрации все CRUD-операции над записями будут доступны через веб-интерфейс без написания дополнительного кода.</p>
+<p>Для входа в панель нужен суперпользователь:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>python manage.py createsuperuser
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>При вводе пароля символы не отображаются — это нормально, они просто скрыты.</p>
+</div>
+<p>Запуск сервера:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>python manage.py runserver
+</span></code></pre></div>
+<p>После запуска панель доступна по адресу <a href="http://127.0.0.1:8000/admin/">127.0.0.1:8000/admin/</a>.</p>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/contrib/admin/">Django Admin — официальная документация</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/ref/contrib/admin/#modeladmin-objects">Кастомизация Django Admin</a></li>
+</ul>
+<h4 id="3_1">Практическое задание 3<a class="headerlink" href="#3_1" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 3</p>
+<ol>
+<li>Зарегистрируйте все таблицы модели в <code>admin.py</code> приложения.</li>
+<li>Создайте суперпользователя.</li>
+<li>Запустите сервер и войдите в панель администратора.</li>
+<li>Добавьте двух владельцев автомобилей и 4 автомобиля. Свяжите каждого владельца минимум с тремя автомобилями так, чтобы не было пересечений по датам владения и продажи.</li>
+</ol>
+</div>
+<hr>
+<h2 id="5-views">5. Контроллеры (Views)<a class="headerlink" href="#5-views" title="Permanent link">¶</a></h2>
+<p>Контроллер — центральный компонент архитектуры MVC. В Django логика обработки запросов хранится в файлах <code>views.py</code>.</p>
+<p>View (представление) — это функция или класс, которые:
+1. Получают HTTP-запрос (<code>HttpRequest</code>).
+2. Обращаются к модели за данными.
+3. Передают данные в HTML-шаблон.
+4. Возвращают HTTP-ответ (<code>HttpResponse</code>).</p>
+<p>Представление всегда обязано вернуть объект <code>HttpResponse</code> (или исключение, например <code>Http404</code>).</p>
+<p>Пример минимального представления из документации:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.http</span><span class="w"> </span><span class="kn">import</span> <span class="n">HttpResponse</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a><span class="k">def</span><span class="w"> </span><span class="nf">my_view</span><span class="p">(</span><span class="n">request</span><span class="p">):</span>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>    <span class="k">return</span> <span class="n">HttpResponse</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Для передачи данных из модели в шаблон используется функция <code>render()</code>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.shortcuts</span><span class="w"> </span><span class="kn">import</span> <span class="n">render</span><span class="p">,</span> <span class="n">get_object_or_404</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">CarOwner</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="k">def</span><span class="w"> </span><span class="nf">owner_detail</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">owner_id</span><span class="p">):</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>    <span class="n">owner</span> <span class="o">=</span> <span class="n">get_object_or_404</span><span class="p">(</span><span class="n">CarOwner</span><span class="p">,</span> <span class="n">pk</span><span class="o">=</span><span class="n">owner_id</span><span class="p">)</span>  <span class="c1"># (2)!</span>
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>    <span class="k">return</span> <span class="n">render</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="s1">'owner.html'</span><span class="p">,</span> <span class="p">{</span><span class="s1">'owner'</span><span class="p">:</span> <span class="n">owner</span><span class="p">})</span>  <span class="c1"># (3)!</span>
+</span></code></pre></div>
+<ol>
+<li><code>owner_id</code> приходит из URL-паттерна (см. раздел 6) — Django сам извлекает его и передаёт функции именованным аргументом.</li>
+<li><code>get_object_or_404</code> эквивалентен вызову <code>CarOwner.objects.get(pk=owner_id)</code> с обработкой исключения <code>DoesNotExist</code>: если записи нет, клиент получит корректную страницу с кодом 404, а не необработанное исключение и <code>500 Internal Server Error</code>.</li>
+<li>Третий аргумент <code>render()</code> — словарь контекста. Ключ <code>'owner'</code> становится именем переменной внутри шаблона <code>owner.html</code>.</li>
+</ol>
+<p>В шаблоне <code>owner.html</code> данные доступны через переменную <code>owner</code>:</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>{{ owner.first_name }} {{ owner.last_name }}<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/views/">Введение в представления (views)</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/shortcuts/#render">Функция render()</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/shortcuts/#get-object-or-404">get_object_or_404()</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/views/#the-http404-exception">Обработка исключения Http404</a></li>
+</ul>
+<h4 id="4">Практическое задание 4<a class="headerlink" href="#4" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 4</p>
+<p>Создайте в <code>views.py</code> представление, которое выводит из базы данных информацию о владельце автомобиля по его идентификатору.</p>
+<p>Создайте шаблон <code>templates/owner.html</code>, который отображает поля, переданные из представления.</p>
+</div>
+<hr>
+<h2 id="6-urls">6. Адресация (URLs)<a class="headerlink" href="#6-urls" title="Permanent link">¶</a></h2>
+<p>URL-маршрутизация в Django работает через файл <code>urls.py</code>. Каждый URL-паттерн связывает адрес с конкретным представлением.</p>
+<p>Структура: в проекте есть главный <code>urls.py</code> (рядом с <code>settings.py</code>), который включает <code>urls.py</code> приложений:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c1"># urls.py проекта (blogfspo/urls.py)</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.contrib</span><span class="w"> </span><span class="kn">import</span> <span class="n">admin</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.urls</span><span class="w"> </span><span class="kn">import</span> <span class="n">path</span><span class="p">,</span> <span class="n">include</span>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a><span class="n">urlpatterns</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>    <span class="n">path</span><span class="p">(</span><span class="s1">'admin/'</span><span class="p">,</span> <span class="n">admin</span><span class="o">.</span><span class="n">site</span><span class="o">.</span><span class="n">urls</span><span class="p">),</span>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>    <span class="n">path</span><span class="p">(</span><span class="s1">''</span><span class="p">,</span> <span class="n">include</span><span class="p">(</span><span class="s1">'project_first_app.urls'</span><span class="p">)),</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a><span class="p">]</span>
+</span></code></pre></div>
+<ol>
+<li><code>include()</code> подключает список маршрутов приложения по префиксу <code>''</code> (то есть без изменений). Если бы вместо <code>''</code> был указан <code>'app/'</code>, все адреса приложения оказались бы вложены под <code>/app/...</code> — сам <code>urls.py</code> приложения при этом менять не пришлось бы.</li>
+</ol>
+<p>В <code>urls.py</code> приложения описываются конкретные маршруты:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="c1"># urls.py приложения</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.urls</span><span class="w"> </span><span class="kn">import</span> <span class="n">path</span>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">views</span>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="n">urlpatterns</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>    <span class="n">path</span><span class="p">(</span><span class="s1">'owner/&lt;int:owner_id&gt;/'</span><span class="p">,</span> <span class="n">views</span><span class="o">.</span><span class="n">owner_detail</span><span class="p">),</span>  <span class="c1"># (1)!</span>
+</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="p">]</span>
+</span></code></pre></div>
+<ol>
+<li><code>&lt;int:owner_id&gt;</code> — конвертер типов. Django извлечёт из этой части URL целое число, отклонив запрос (вернёт 404) для нечислового значения, и передаст его функции <code>owner_detail</code> как именованный аргумент <code>owner_id</code>.</li>
+</ol>
+<p><strong>Документация:</strong></p>
+<ul>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/urls/">URL dispatcher — полная документация</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/urls/#path-converters">Конвертеры типов в URL</a></li>
+<li><a href="https://docs.djangoproject.com/en/5.2/topics/http/urls/#including-other-urlconfs">include() и разбивка URL по приложениям</a></li>
+</ul>
+<h4 id="5">Практическое задание 5<a class="headerlink" href="#5" title="Permanent link">¶</a></h4>
+<div class="admonition task">
+<p class="admonition-title">Практическое задание 5</p>
+<ol>
+<li>Создайте файл <code>urls.py</code> в папке приложения.</li>
+<li>Подключите его к главному <code>urls.py</code> проекта через <code>include()</code>.</li>
+<li>Опишите URL-маршрут, который принимает идентификатор владельца и вызывает представление из задания 4.</li>
+</ol>
+<p>Ожидаемый результат: страница <code>127.0.0.1:8000/owner/1</code> показывает информацию о первом владельце автомобилей.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.follow", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

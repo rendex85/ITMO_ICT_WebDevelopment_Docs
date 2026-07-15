@@ -1,0 +1,1701 @@
+<!DOCTYPE html><html lang="ru" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Документация к лабораторным работам по дисциплине «Веб-программирование» ИТМО 2025–2026">
+      
+      
+      
+      
+        <link rel="prev" href="../../lab2/practice3/">
+      
+      
+        <link rel="next" href="../practice1/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Задание - Веб-программирование. Лабораторные работы.</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-django-django-rest-framework" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Лабораторные работы." class="md-header__button md-logo" aria-label="Веб-программирование. Лабораторные работы." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Лабораторные работы.
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Задание
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Лабораторные работы." class="md-nav__button md-logo" aria-label="Веб-программирование. Лабораторные работы." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Веб-программирование. Лабораторные работы.
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Сдача работ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Сдача работ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../submission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Порядок сдачи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../submission/mkdocs-deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Документация и деплой
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1. Сокеты
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1. Сокеты
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теория
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab1/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Примеры реализации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2. Django
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2. Django
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab2/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab2/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab2/practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab2/practice3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3. Django REST Framework
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3. Django REST Framework
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Задание
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Порядок выполнения
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Варианты (курс «Основы баз данных»)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Требования к работе
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сдача
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Сдача">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Этап 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Этап 2
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4. Vue.js
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4. Vue.js
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/assignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задание
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Теория
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lab4/practice3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Задание
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Порядок выполнения
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Варианты (курс «Основы баз данных»)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Требования к работе
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сдача
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Сдача">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Этап 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Этап 2
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-django-django-rest-framework">ЛР3. Задание — Реализация серверной части приложения средствами Django и Django REST Framework<a class="headerlink" href="#3-django-django-rest-framework" title="Permanent link">¶</a></h1>
+<p><strong>Цель:</strong> овладеть практическими навыками по реализации REST API средствами Django REST Framework.</p>
+<p><strong>Программное обеспечение:</strong> Python 3.6+, Django 3, Django REST Framework (DRF), PostgreSQL.</p>
+<hr>
+<h2 id="_1">Задание<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
+<p>Реализовать серверную часть приложения, используя фреймворк Django, Django REST Framework, Djoser и СУБД PostgreSQL, в соответствии с вариантом задания лабораторной работы.</p>
+<p>Работа выполняется индивидуально.</p>
+<hr>
+<h2 id="_2">Порядок выполнения<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<ol>
+<li>Выполнить практическую работу <a href="../practice1/">3.1</a> и <a href="../practice2/">3.2</a>.</li>
+<li>Выбрать вариант из раздела <a href="#варианты-курс-основы-баз-данных">Варианты</a> ниже или предложить собственный.</li>
+<li>Реализовать модель базы данных средствами Django ORM.</li>
+<li>Реализовать логику работы API средствами Django REST Framework (используя методы сериализации).</li>
+<li>Подключить регистрацию / авторизацию по токенам / вывод информации о текущем пользователе средствами Djoser.</li>
+<li>Реализовать документацию, описывающую работу используемых endpoint-ов средствами MkDocs.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Свой вариант</p>
+<p>Можно предложить индивидуальную тему. Функционал в этом случае, как и модель базы данных, необходимо согласовать с преподавателем на консультации.</p>
+</div>
+<p>Код практической и лабораторной части должен быть загружен в репозиторий курса в соответствии с инструкциями по сдаче работ.</p>
+<hr>
+<h2 id="_3">Варианты (курс «Основы баз данных»)<a class="headerlink" href="#_3" title="Permanent link">¶</a></h2>
+<p>Варианты предметных областей, заимствованные из лабораторной работы №2 («Анализ данных. Построение инфологической модели данных БД») курса «Основы баз данных». Формулировки описывают предметную область для проектирования БД — при реализации на Django нужно реализовать всю указанную функциональность в виде веб-сервиса.</p>
+<details class="note">
+<summary>Показать варианты (20)</summary>
+<details class="note">
+<summary>Вариант 1 — Администратор гостиницы</summary>
+<p>Создать программную систему, предназначенную для администратора гостиницы. Такая система должна обеспечивать хранение сведений об имеющихся в гостинице номерах, о проживающих в гостинице клиентах и о служащих, убирающихся в номерах. Количество номеров в гостинице известно, и имеются номера трёх типов: одноместный, двухместный и трёхместный, отличающиеся стоимостью проживания в сутки. В каждом номере есть телефон.</p>
+<p>О каждом проживающем должна храниться следующая информация: номер паспорта, фамилия, имя, отчество, город, из которого он прибыл, дата поселения в гостинице, выделенный гостиничный номер.</p>
+<p>О служащих гостиницы должна быть известна информация следующего содержания: фамилия, имя, отчество, где (этаж) и когда (день недели) он убирает. Служащий гостиницы убирает все номера на одном этаже в определённые дни недели, при этом в разные дни он может убирать разные этажи.</p>
+<p>Работа с системой предполагает получение следующей информации:</p>
+<ul>
+<li>о клиентах, проживавших в заданном номере, в заданный период времени;</li>
+<li>о количестве клиентов, прибывших из заданного города;</li>
+<li>о том, кто из служащих убирал номер указанного клиента в заданный день недели;</li>
+<li>сколько в гостинице свободных номеров;</li>
+<li>список клиентов с указанием места жительства, которые проживали в те же дни, что и заданный клиент, в определённый период времени.</li>
+</ul>
+<p>Администратор должен иметь возможность выполнить следующие операции:</p>
+<ul>
+<li>принять на работу или уволить служащего гостиницы;</li>
+<li>изменить расписание работы служащего;</li>
+<li>поселить или выселить клиента.</li>
+</ul>
+<p>Необходимо предусмотреть также возможность автоматической выдачи отчёта о работе гостиницы за указанный квартал текущего года. Такой отчёт должен содержать следующие сведения:</p>
+<ul>
+<li>число клиентов за указанный период в каждом номере;</li>
+<li>количество номеров на каждом этаже;</li>
+<li>общая сумма дохода за каждый номер;</li>
+<li>суммарный доход по всей гостинице.</li>
+</ul>
+</details>
+<details class="note">
+<summary>Вариант 2 — Библиотека</summary>
+<p>Создать программную систему, предназначенную для работников библиотеки. Такая система должна обеспечивать хранение сведений об имеющихся в библиотеке книгах, о читателях библиотеки и читальных залах.</p>
+<p>Для каждой книги в БД должны храниться следующие сведения: название книги, автор(ы), издательство, год издания, раздел, число экземпляров этой книги в каждом зале библиотеки, а также шифр книги и дата закрепления книги за читателем. Книги могут перерегистрироваться в другом зале.</p>
+<p>Сведения о читателях библиотеки должны включать номер читательского билета, ФИО читателя, номер паспорта, дату рождения, адрес, номер телефона, образование, наличие учёной степени.</p>
+<p>Читатели закрепляются за определённым залом, могут переписаться в другой зал и могут записываться и выписываться из библиотеки.</p>
+<p>Библиотека имеет несколько читальных залов, которые характеризуются номером, названием и вместимостью, то есть количеством людей, которые могут одновременно работать в зале.</p>
+<p>Библиотека может получать новые книги и списывать старые. Шифр книги может измениться в результате переклассификации, а номер читательского билета — в результате перерегистрации.</p>
+<p>Библиотекарю могут потребоваться следующие сведения о текущем состоянии библиотеки:</p>
+<ul>
+<li>Какие книги закреплены за заданным читателем?</li>
+<li>Кто из читателей взял книгу более месяца тому назад?</li>
+<li>За кем из читателей закреплены книги, количество экземпляров которых в библиотеке не превышает 2?</li>
+<li>Сколько в библиотеке читателей младше 20 лет?</li>
+<li>Сколько читателей в процентном отношении имеют начальное образование, среднее, высшее, учёную степень?</li>
+</ul>
+<p>Библиотекарь может выполнять следующие операции:</p>
+<ul>
+<li>записать в библиотеку нового читателя;</li>
+<li>исключить из списка читателей людей, записавшихся в библиотеку более года назад и не прошедших перерегистрацию;</li>
+<li>списать старую или потерянную книгу;</li>
+<li>принять книгу в фонд библиотеки.</li>
+</ul>
+<p>Необходимо предусмотреть возможность выдачи отчёта о работе библиотеки в течение месяца. Отчёт должен включать в себя следующую информацию: количество книг и читателей на каждый день в каждом из залов и в библиотеке в целом, количество читателей, записавшихся в библиотеку в каждый зал и в библиотеку за отчётный месяц.</p>
+</details>
+<details class="note">
+<summary>Вариант 3 — Завуч школы</summary>
+<p>Создать программную систему, предназначенную для завуча школы. Она должна обеспечивать хранение сведений о каждом учителе, классном руководстве, о предметах, которые он преподаёт в заданный период, номере закреплённого за ним кабинета, о расписании занятий. Существуют учителя, которые не имеют собственного кабинета.</p>
+<p>Об учениках должны храниться следующие сведения: фамилия и имя, в каком классе учится, какую оценку имеет в текущей четверти по каждому предмету.</p>
+<p>Завуч должен иметь возможность добавить сведения о новом учителе или ученике, внести в базу данных четвертные оценки учеников каждого класса по каждому предмету, удалить данные об уволившемся учителе и отчисленном из школы ученике, внести изменения в данные об учителях и учениках, в том числе поменять оценку ученика по тому или иному предмету. В задачу завуча входит также составление расписания.</p>
+<p>Завучу могут потребоваться следующие сведения:</p>
+<ul>
+<li>Какой предмет будет в заданном классе, в заданный день недели на заданном уроке?</li>
+<li>Сколько учителей преподаёт каждую из дисциплин в школе?</li>
+<li>Список учителей, преподающих те же предметы, что и учитель, ведущий информатику в заданном классе.</li>
+<li>Сколько мальчиков и девочек в каждом классе?</li>
+<li>Сколько кабинетов в школе для базовых и профильных дисциплин?</li>
+</ul>
+<p>Необходимо предусмотреть возможность получения документа, представляющего собой отчёт об успеваемости заданного класса. Отчёт включает сведения об успеваемости за четверть по каждому предмету. Необходимо подсчитать средний балл по каждому предмету, по классу в целом, указать общее количество учеников в классе. Для класса указать классного руководителя.</p>
+</details>
+<details class="note">
+<summary>Вариант 4 — Выставка собак</summary>
+<p>Создать программную систему, предназначенную для организаторов ежегодных выставок собак. Выставки могут быть моно- и полипородные. Она должна обеспечивать хранение сведений о собаках — участниках выставок и экспертах. Участие может быть индивидуальным или от клуба. У выставки могут быть спонсоры, которые могут спонсировать разные выставки.</p>
+<p>Для каждой собаки в БД должны храниться сведения о том, к какому клубу она относится, кличка, порода и возраст, классность, сведения о родословной (номер документа, клички родителей), дата последней прививки, фамилия, имя, отчество и паспортные данные хозяина. Перед соревнованиями собаки должны пройти обязательный медосмотр.</p>
+<p>Т.к. участие является платным, то хозяин обязан после регистрации до прохождения медосмотра оплатить счёт и предоставить его организаторам. Собака допускается до соревнований, если она успешно прошла медосмотр.</p>
+<p>Сведения об эксперте должны включать фамилию и имя, номер ринга, который он обслуживает, клуб, название клуба, в котором он состоит. Каждый ринг могут обслуживать несколько экспертов. Каждая порода собак выступает на своём ринге, но на одном и том же ринге в разное время могут выступать разные породы.</p>
+<p>Каждая собака должна выполнить 3 упражнения, за каждое из которых она получает баллы от каждого эксперта. Итогом выставки является определение медалистов по каждой породе по итоговому рейтингу.</p>
+<p>Организатор выставки должен иметь возможность добавить в базу нового участника или нового эксперта, снять эксперта с судейства, заменив его другим, отстранить собаку от участия в выставке.</p>
+<p>Организатору выставки могут потребоваться следующие сведения:</p>
+<ul>
+<li>На каком ринге выступает заданный хозяин со своей собакой?</li>
+<li>Какими породами представлен заданный клуб?</li>
+<li>Сколько собак были отстранены от участия в выставке?</li>
+<li>Какие эксперты обслуживают породу?</li>
+<li>Количество участников по каждой породе?</li>
+</ul>
+<p>Необходимо предусмотреть возможность выдачи отчёта о результатах заданной выставки (сколько всего участников, какие породы, сколько медалей по каждой породе).</p>
+</details>
+<details class="note">
+<summary>Вариант 5 — Типография</summary>
+<p>Создать программную систему, предназначенную для информационного обслуживания редакторов, менеджеров и других сотрудников типографии. БД должна содержать данные о сотрудниках компании, книгах, авторах, финансовом состоянии компании и предоставлять возможность получать разнообразные отчёты.</p>
+<p>В соответствии с предметной областью система строится с учётом следующих особенностей:</p>
+<ul>
+<li>каждая книга издаётся в рамках контракта;</li>
+<li>книга может быть написана несколькими авторами;</li>
+<li>контракт подписывается одним менеджером и всеми авторами книги;</li>
+<li>каждый автор может написать несколько книг (по разным контрактам);</li>
+<li>порядок, в котором авторы указаны на обложке, влияет на размер гонорара;</li>
+<li>если сотрудник является редактором, то он может работать одновременно над несколькими книгами;</li>
+<li>у каждой книги может быть несколько редакторов, один из них — ответственный редактор;</li>
+<li>каждый заказ оформляется на одного заказчика;</li>
+<li>в заказе на покупку может быть перечислено несколько книг.</li>
+</ul>
+<p>Сотрудникам могут понадобиться следующие сведения:</p>
+<ul>
+<li>список всех изданных книг заданного автора;</li>
+<li>список ответственных редакторов для всех изданий;</li>
+<li>количество редакторов каждой книги;</li>
+<li>количество контрактов за каждый месяц за истекший год;</li>
+<li>список всех менеджеров, которые имеют максимальное количество контрактов за определённый период.</li>
+</ul>
+<p>Необходимо предусмотреть возможность выдачи отчёта о всех контрактах за каждый месяц истекшего квартала с указанием для каждого контракта наименования книги, количества авторов и редакторов, количества страниц, наличия иллюстраций. В отчёте указать количество изданий за каждый месяц и общее количество за квартал.</p>
+</details>
+<details class="note">
+<summary>Вариант 6 — Распределение газет по почтовым отделениям</summary>
+<p>Создать программную систему, позволяющую отслеживать распределение по почтовым отделениям газет, печатающихся в типографиях города.</p>
+<p>Система должна обеспечивать хранение, просмотр и изменение сведений о газетах, почтовых отделениях, получающих газеты, и о типографиях, выпускающих газеты. Сведения о газетах включают в себя: название газеты, индекс издания, фамилию, имя и отчество редактора, цену экземпляра газеты. Цены могут меняться. Возможно появление новых газет и изменение индекса существующего издания. Для типографий указываются их названия и адреса.</p>
+<p>В типографии разными тиражами печатаются газеты нескольких наименований. Типография может быть закрыта, тогда необходимо скорректировать работу других типографий с учётом потребностей почтовых отделений в газетах.</p>
+<p>Почтовое отделение имеет номер и адрес. На каждое почтовое отделение поступают в определённых количествах газеты разных наименований, причём часть экземпляров одной и той же газеты может быть напечатана в одной типографии, а часть — в другой.</p>
+<p>Пользователям системы может потребоваться следующая информация:</p>
+<ul>
+<li>По каким адресам печатаются газеты данного наименования?</li>
+<li>Фамилия редактора газеты, которая печатается в указанной типографии самым большим тиражом?</li>
+<li>На какие почтовые отделения (адреса) поступает газета, имеющая цену больше указанной?</li>
+<li>Какие газеты и куда (номер почты) поступают в количестве меньшем, чем заданное?</li>
+<li>Куда поступает данная газета, печатающаяся по данному адресу?</li>
+</ul>
+<p>Необходимо предусмотреть возможность выдачи справки об индексе и цене указанной газеты и отчёта о работе типографий с почтовыми отделениями города. Отчёт должен содержать по каждой типографии следующие сведения: общее количество печатающихся в типографии газет, количество газет каждого наименования, какие газеты и в каком количестве типография отправляет в каждое почтовое отделение.</p>
+</details>
+<details class="note">
+<summary>Вариант 7 — Птицефабрика</summary>
+<p>Создать программную систему, ориентированную на администрацию птицефабрики и позволяющую работать с информацией о работниках фабрики и об имеющихся на ней курах.</p>
+<p>О каждой курице должна храниться следующая информация: вес, возраст, порода, количество ежемесячно получаемых от курицы яиц, а также информация о местонахождении курицы.</p>
+<p>Сведения о породе включают в себя: название породы, среднее количество яиц в месяц (производительность) и средний вес, номер рекомендованной и содержание диеты. Диеты могут меняться в зависимости от сезона.</p>
+<p>Птицефабрика имеет несколько цехов. В каждой клетке может находиться несколько куриц. Код клетки, где находится курица, характеризуется номером цеха, номером ряда в цехе и номером клетки в ряду. Курицы могут пересаживаться из клетки в клетку.</p>
+<p>Директор птицефабрики может принять или уволить работника. О работниках птицефабрики в БД должна храниться следующая информация: паспортные данные, зарплата, договор о трудоустройстве, данные об увольнении, закреплённые за работником клетки.</p>
+<p>Не должно быть куриц, не обслуживаемых ни одним работником. Количество куриц может изменяться как в большую, так и в меньшую сторону, в отдельные моменты времени часть клеток может пустовать.</p>
+<p>Директору могут потребоваться следующие сведения:</p>
+<ul>
+<li>Какое количество яиц получают от каждой курицы данного веса, породы, возраста?</li>
+<li>В каком цехе наибольшее количество кур определённой породы?</li>
+<li>Среднее количество яиц, которое получает в день каждый работник от обслуживаемых им кур?</li>
+<li>Сколько кур каждой породы в каждом цехе?</li>
+<li>Какова для каждой породы разница между показателями породы и средними показателями по птицефабрике?</li>
+</ul>
+<p>Требуется сформировать отчёт о работе птицефабрики за прошедший месяц. Отчёт должен включать следующую информацию: количество яиц, куриц и средняя производительность по каждой породе по цехам, общее количество кур на фабрике, общее количество яиц, полученное птицефабрикой за отчётный месяц.</p>
+</details>
+<details class="note">
+<summary>Вариант 8 — Рекламное агентство</summary>
+<p>Создать программную систему, предназначенную для отдела маркетинга рекламного агентства.</p>
+<p>Одной из задач, решаемых отделом маркетинга рекламного агентства «Луч», является учёт работы с клиентами. Для этого необходимо организовать оперативный учёт поступивших и выполненных заявок клиентов (рекламодателей).</p>
+<p>Рекламное агентство заключает трудовые соглашения с заказчиками на исполнение определённого вида рекламных услуг. Для оформления заявки рекламодатель должен указать контактное лицо, телефон и электронный адрес для связи. Рекламодатель оформляет заявку на рекламу, пользуясь прайс-листом, в котором указаны цены по наименованию рекламных услуг, предоставляемых агентством «Луч». Здесь же оговариваются исполнители изготовления рекламы (сотрудники агентства), стоимость и объём (количество) работ. Для выполнения работ необходимо знать единицы измерения и материалы. Заказчик должен иметь контактные данные исполнителя.</p>
+<p>Согласно заявке выписывается Платёжное Поручение Заказчику, которое он обязан оплатить.</p>
+<p>После оплаты счёта агентство обязуется предоставить рекламные продукты. Заказ считается выполненным, если оплачено Платёжное поручение.</p>
+<p>Перечень возможных запросов к базе данных:</p>
+<ul>
+<li>список выполненных работ, фиксирующих дату оплаты заявки, заказчиков, код услуги, фамилию исполнителя;</li>
+<li>список платёжных поручений, выставленных рекламодателям за любой промежуток времени, фиксирующий заказчика, услугу, состояние заявки (оплачено или нет);</li>
+<li>просмотр номенклатуры рекламных услуг, предлагаемых агентством по видам услуг;</li>
+<li>список заявок, заключённых каждым отдельным заказчиком за любой промежуток времени;</li>
+<li>список сотрудников с указанием количества заявок, которые выполнял каждый сотрудник в заданный период.</li>
+</ul>
+<p>Перечень возможных отчётов: отчёт об объёме (стоимости) работ, выполненных всеми исполнителями, за последний квартал.</p>
+</details>
+<details class="note">
+<summary>Вариант 9 — Автобусный парк</summary>
+<p>Создать программную систему, предназначенную для диспетчера автобусного парка частной транспортной фирмы. Фирма обслуживает несколько коммерческих маршрутов. Такая система должна обеспечивать хранение сведений о водителях, о маршрутах и характеристиках автобусов.</p>
+<p>Каждый водитель характеризуется паспортными данными, классом, стажем работы и окладом, причём оклад зависит от класса и стажа работы.</p>
+<p>Маршрут автобуса характеризуется номером маршрута, названием начального и конечного пункта движения, временем начала и конца движения, интервалом движения и протяжённостью в минутах (время движения от кольца до кольца). Характеристиками автобуса являются: номер государственной регистрации автобуса, его тип и вместимость, причём вместимость автобуса зависит от его типа.</p>
+<p>Каждый водитель закреплён за определённым автобусом и работает на определённом маршруте, но в случае поломки своего автобуса или болезни другого водителя может пересесть на другую машину.</p>
+<p>В базе должен храниться график работы водителей.</p>
+<p>Необходимо предусмотреть возможность корректировки БД в случаях поступления на работу нового водителя, списания старого автобуса, введения нового маршрута или изменения старого и т.п.</p>
+<p>Диспетчеру автопарка могут потребоваться следующие сведения:</p>
+<ul>
+<li>Список водителей, работающих на определённом маршруте с указанием графика их работы?</li>
+<li>Когда начинается и заканчивается движение автобусов на каждом маршруте?</li>
+<li>Какова общая протяжённость маршрутов, обслуживаемых автопарком?</li>
+<li>Какие автобусы не вышли на линию в заданный день и по какой причине (неисправность, отсутствие водителя)?</li>
+<li>Сколько водителей каждого класса работает в автопарке?</li>
+</ul>
+<p>Необходимо предусмотреть возможность выдачи отчёта по автопарку, сгруппированного по типам автобусов, с указанием маршрутов, обслуживаемых автобусами каждого типа. Для маршрутов должны быть указаны все характеристики, включая списки автобусов и водителей, обслуживающих каждый маршрут. Отчёт должен содержать сведения о суммарной протяжённости обслуживаемых маршрутов, о количестве имеющихся в автопарке автобусов каждого типа, о количестве водителей, их среднем возрасте и стаже.</p>
+</details>
+<details class="note">
+<summary>Вариант 10 — Лечебная клиника</summary>
+<p>Создать программную систему, предназначенную для администратора лечебной клиники.</p>
+<p>Приём пациентов ведут несколько врачей различных специализаций. На каждого пациента клиники заводится медицинская карта, в которой отражается вся информация по личным данным больного и истории его заболеваний (диагнозы). При очередном посещении врача в карте отражается дата и время приёма, диагноз, текущее состояние больного, рекомендации по лечению. Так как приём ведётся только на коммерческой основе, после очередного посещения пациент должен оплатить медицинские услуги (каждый приём оплачивается отдельно). Расчёт стоимости посещения определяется врачом согласно прейскуранту по клинике.</p>
+<p>Для ведения внутренней отчётности необходима следующая информация о враче: фамилия, имя, отчество, специальность, образование, пол, дата рождения и дата начала и окончания работы в клинике, данные по трудовому договору. Для каждого врача составляется график работы с указанием рабочих и выходных дней.</p>
+<p>Приём пациентов врачи могут вести в разных кабинетах. Каждый кабинет имеет определённый режим работы, ответственного и внутренний телефон.</p>
+<p>Перечень возможных запросов к базе данных:</p>
+<ol>
+<li>Вывести по алфавиту список всех пациентов заданного врача с датами и стоимостью приёмов.</li>
+<li>Вывести телефоны всех пациентов, которые посещали отоларингологов и год рождения которых больше, чем 1987.</li>
+<li>Вывести список врачей, в графике которых среди рабочих дней имеется заданный.</li>
+<li>Количество приёмов пациентов по датам.</li>
+<li>Вычислить суммарную стоимость лечения пациентов по дням и по врачам.</li>
+<li>Список пациентов, уже оплативших лечение.</li>
+</ol>
+<p>Перечень возможных отчётов: отчёт о работе врачей в заданный промежуток времени с указанием списка принятых пациентов, их диагноза и стоимости услуг с вычислением суммарного дохода по каждому врачу.</p>
+</details>
+<details class="note">
+<summary>Вариант 11 — Биржа труда</summary>
+<p>Для биржи труда создаётся ИС, главной целью которой является хранение информации о соискателях и вакансиях, а также формирование резюме соискателя, вывод данных о работодателях, состоянии вакансии, проходящих курсах и т.д. В отчётах фигурируют данные о соискателях, закрытых вакансиях, проводимых курсах, работодателях.</p>
+<p>Для каждого соискателя составляется резюме, осуществляется подбор вакансии по профессии и образованию, начисляется пособие. Размер пособия зависит от размера последней заработной платы соискателя. При начислении пособия необходима информация о датах начала и окончания выплаты пособия.</p>
+<p>Соискателям предлагается пройти курсы. После прохождения курсов соискатели получают разряд по освоенной профессии.</p>
+<p>Для работодателей фиксируются их контактные данные (название, адрес, контактное лицо, телефон, электронный адрес), дата подачи вакансии, состояние вакансии. Работодатель при размещении вакансии должен указать в заявке перечень требуемых профессий, образование соискателя, требуемый стаж, разряд, заработную плату. Возможна дополнительная информация.</p>
+<p>Перечень возможных запросов к базе данных:</p>
+<ol>
+<li>Выбор профессий соискателей, не представленных в таблице «Вакансии».</li>
+<li>Получить все возможные варианты вакансий для соискателей.</li>
+<li>Посчитать количество дней с момента предложения вакансии для незакрытых вакансий.</li>
+<li>Подсчитать количество выплачиваемых пособий на текущий момент.</li>
+<li>Подсчитать количество вакансий, в которых требуется высшее образование и заработная плата от 5000 до 60000.</li>
+</ol>
+<p>Перечень возможных отчётов: для каждого предприятия вывести список открытых вакансий с указанием их общего количества.</p>
+</details>
+<details class="note">
+<summary>Вариант 12 — Учебная часть колледжа</summary>
+<p>Создать программную систему, предназначенную для учебной части колледжа.</p>
+<p>Она должна обеспечивать хранение сведений о каждом преподавателе, о дисциплинах, которые он преподаёт, номере закреплённого за ним кабинета, о расписании занятий. Существуют преподаватели, которые не имеют собственного кабинета.</p>
+<p>О студентах должны храниться следующие сведения: фамилия и имя, в какой группе учится, какую оценку имеет в текущем семестре по каждой дисциплине.</p>
+<p>Замдекана должен иметь возможность добавить сведения о новом преподавателе или студенте, внести в базу данных семестровые оценки студентов каждой группы по каждой дисциплине, удалить данные об уволившемся преподавателе и отчисленном из колледжа студенте, внести изменения в данные о преподавателях и студентах, в том числе поменять оценку студента по той или иной дисциплине.</p>
+<p>В задачу диспетчера учебной части входит составление расписания.</p>
+<p>Замдекана могут потребоваться следующие сведения:</p>
+<ul>
+<li>Какой предмет будет в заданной группе в заданный день недели на заданном уроке?</li>
+<li>Кто из преподавателей преподаёт в заданной группе?</li>
+<li>В каких группах преподаёт заданный предмет заданный преподаватель?</li>
+<li>Расписание на заданный день недели для указанной группы?</li>
+<li>Сколько студентов обучается на каждом курсе в указанном классе?</li>
+</ul>
+<p>Необходимо предусмотреть возможность получения документа, представляющего собой сводные ведомости успеваемости за семестр по каждой группе. В ведомости необходимо предусмотреть сведения о среднем балле группы за семестр.</p>
+</details>
+<details class="note">
+<summary>Вариант 13 — Товарно-сырьевая биржа</summary>
+<p>Создать программную систему, предназначенную для хранения информации о торгах на товарно-сырьевой бирже.</p>
+<p>На торги могут быть представлены разные товары одной и той же фирмы и одни и те же товары разных фирм. Каждый товар имеет свой уникальный код, произведён определённой фирмой в определённое время. Товар имеет гарантийный срок хранения, единицу измерения. Товар считается просроченным, если дата его отгрузки более поздняя, чем дата производства этого товара в сумме с гарантийным сроком хранения. Товары поставляются партиями. Партия характеризуется: номером, количеством единиц в партии, ценой поставляемого товара, условиями поставки (предоплата или нет). Партии товаров выставляют брокеры. В одну партию товаров включаются разнообразные товары от разных производителей. Считается, что партии товаров, выставленные на продажу, покупает сама биржа, и она же расплачивается с брокером и производителями товара. Если условием поставки указана предоплата, то биржа перечисляет деньги в день заключения договора, а если нет — то в день отгрузки.</p>
+<p>Брокеры работают за фиксированный процент прибыли — 10% от суммы заключённых сделок. Ежемесячно брокеры перечисляют конторе, в которой они работают, фиксированную сумму денег, а все остальные заработанные ими деньги составляют их чистый доход (зарплату).</p>
+<p>Перечень возможных запросов к базе данных:</p>
+<ul>
+<li>подсчитать, сколько единиц товара каждого вида выставлено на продажу от начала торгов до заданной даты;</li>
+<li>найти фирму-производителя товаров, которая за заданный период времени выручила максимальную сумму денег;</li>
+<li>найти товары, которые никогда не выставляли на продажу брокеры заданной конторы;</li>
+<li>найти все факты выставления на продажу товаров с просроченной годностью (номер партии, код товара, наименование товара, данные о брокере);</li>
+<li>найти зарплату всех брокеров заданной конторы.</li>
+</ul>
+<p>Необходимо предусмотреть возможность получения отчёта по последним торгам по всем товарам с указанием фирм, предлагающих товар в партиях, количества единиц, суммарного количества по торгам, общего количества наименований, участвующих в торгах.</p>
+</details>
+<details class="note">
+<summary>Вариант 14 — Аэропорт</summary>
+<p>Создать программную систему, предназначенную для администрации аэропорта некоторой компании-авиаперевозчика.</p>
+<p>Рейсы обслуживаются бортами, принадлежащими разным авиаперевозчикам. О каждом самолёте необходима следующая минимальная информация: номер самолёта, тип, число мест, скорость полёта, компания-авиаперевозчик. Один тип самолёта может летать на разных маршрутах и по одному маршруту могут летать разные типы самолётов.</p>
+<p>О каждом рейсе необходима следующая информация: номер рейса, расстояние до пункта назначения, пункт вылета, пункт назначения; дата и время вылета, дата и время прилёта, транзитные посадки (если есть), пункты посадки, дата и время транзитных посадок и дата и время их вылета, количество проданных билетов. Каждый рейс обслуживается определённым экипажем, в состав которого входят командир корабля, второй пилот, штурман и стюардессы или стюарды. Каждый экипаж может обслуживать разные рейсы на разных самолётах. Необходимо предусмотреть наличие информации о допуске члена экипажа к рейсу.</p>
+<p>Администрация компании-владельца аэропорта должна иметь возможность принять работника на работу или уволить. При этом необходима следующая информация: ФИО, возраст, образование, стаж работы, паспортные данные. Эта же информация необходима для сотрудников сторонних компаний.</p>
+<p>Перечень возможных запросов:</p>
+<ul>
+<li>Выбрать марку самолёта, которая чаще всего летает по маршруту.</li>
+<li>Выбрать маршрут/маршруты, по которым летают рейсы, заполненные менее чем на ХХ %.</li>
+<li>Определить наличие свободных мест на заданный рейс.</li>
+<li>Определить количество самолётов, находящихся в ремонте.</li>
+<li>Определить количество работников компании-авиаперевозчика.</li>
+</ul>
+<p>Необходимо предусмотреть возможность получения отчёта о бортах компании-владельца по маркам с характеристикой марки. Указать общее количество бортов и количество бортов по каждой марке.</p>
+</details>
+<details class="note">
+<summary>Вариант 15 — Альпинистский клуб</summary>
+<p>Создать программную систему, предназначенную для администратора альпинистского клуба. Альпинистский клуб организует восхождения в разных точках мира. Система должна обеспечить сохранение информации о хронике восхождений.</p>
+<p>Для каждого восхождения формируется группа. В состав группы могут входить альпинисты из других клубов. Поэтому нужно иметь информацию о каждом клубе (название, страна, город, контактное лицо, e-mail, телефон). Необходимо иметь описание маршрута и продолжительность восхождения. Необходимо обеспечить сохранение даты/времени начала и завершения каждого восхождения (планируемого и фактического), имён и адресов участвовавших в нём альпинистов, названия и высоты горы, страны и района, где эта гора расположена. После завершения восхождения фиксируется информация об успешности восхождения для каждого участника и группы в целом. При возникновении нештатных ситуаций необходимо указать для каждого участника, что случилось (травма, пропал без вести, летальный исход и т.д.) и в пояснении о группе дать подробности.</p>
+<p>Администратор должен иметь возможность:</p>
+<ul>
+<li>добавления сведений о новом альпинисте, новой вершине;</li>
+<li>изменения сведений об альпинистах и вершинах;</li>
+<li>формирования новых групп и внесения всей информации после завершения восхождения группой.</li>
+</ul>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Показать список альпинистов, осуществлявших восхождение в указанный интервал дат.</li>
+<li>Показать список восхождений (групп), которые осуществлялись в указанный пользователем период времени.</li>
+<li>Предоставить информацию о том, сколько альпинистов побывали на каждой горе.</li>
+<li>Предоставить данные о вершинах, если на них не было восхождений.</li>
+<li>Показать информацию о количестве восхождений каждого альпиниста на каждую гору.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором для каждой горы отражается список групп, осуществлявших восхождение, в хронологическом порядке в заданный период времени. Для каждого восхождения выводится информация о количестве членов в группе и итоговое значение по участникам по всему отчёту.</p>
+</details>
+<details class="note">
+<summary>Вариант 16 — Музейные фонды</summary>
+<p>Создать программную систему, предназначенную для управления музейными фондами.</p>
+<p>Музейные предметы хранятся в музейных фондах. Фонды могут располагаться по различным адресам.</p>
+<p>Существуют различные фонды: живопись, графика, икона, скульптура, декоративно-прикладное искусство (ДПИ), нумизматика, археология, рукописи и редкая книга и т.п. Для удобства работы в ряде фондов предусмотрены вспомогательные картотеки комплектов — сервизов и гарнитуров в ДПИ, альбомов в графике, иконостасов в древнерусском искусстве и т.п. Необходимо реализовать ведение карточек музейных предметов — инвентарный номер, название, дата создания, точно определена дата создания или приблизительно, авторах работы (только первый автор — ФИО, дата рождения, страна), выставки, в которых участвовал музейный предмет. Необходимо вести учёт движения (приём на хранение, передача на выставку, возвращение с выставки, списание и т.п.) музейных предметов вне музея (знать информацию об организации, которой на время передаётся предмет — название, адрес, телефон, ФИО контактного лица, адрес, где проводится выставка, название выставки, дата начала работы, дата окончания работы) и внутри музея (из фонда в фонд), осуществлять оформление актов движения. Акты подписывает руководитель музея и хранитель фонда, отвечающий за предметы в музейном фонде. Предметы могут передаваться как в составе целого комплекта, так и по отдельности.</p>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Для каждого фонда указать количество выставок, в которых участвовали предметы из этого фонда.</li>
+<li>Для каждого комплекта указать количество единиц в комплекте.</li>
+<li>Для заданного предмета вывести список других предметов, которые участвовали в тех же выставках, что и заданный.</li>
+<li>Вывести информацию по количеству списанных предметов по каждому музейному фонду в заданный период времени.</li>
+<li>Найти процентное соотношение объёма музейных фондов.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором для каждого музейного фонда формируется список музейных предметов с указанием информации по акту поступления этого предмета в фонд и количества выставок, в котором он участвовал, общего количества предметов в фонде и в целом по музею.</p>
+</details>
+<details class="note">
+<summary>Вариант 17 — Учёт ГСМ</summary>
+<p>Создать программную систему, предназначенную для учёта горюче-смазочных материалов (ГСМ).</p>
+<p>Предприятие имеет несколько автобаз. На каждой автобазе (код, название, адрес) ведётся учёт горюче-смазочных средств (ГСМ), заправляемых в автомобили, выполняющих рейсы по соответствующим путевым листам. В путевом листе отражается информация о рейсе: пункты погрузки и разгрузки, пробег общий и с грузом, наименования грузоотправителя и грузополучателя, время в наряде (в днях и/или часах). При заправке автомобилей в гараже формируется раздаточная ведомость, в которой указаны: номер ведомости, дата. В одной ведомости могут быть оформлены данные на нескольких водителей. В каждой позиции ведомости записывается: марка автомобиля, государственный регистрационный номер автомобиля, номер путевого листа, фамилия, инициалы водителя, количество заправленного ГСМ в литрах и килограммах. ГСМ — это бензин, дизтопливо, дизмасло, автол, солидол, нигрол и т.п. Для каждого автомобиля на одну поездку может быть выделено несколько видов ГСМ. Ведомость подписывает сотрудник, имеющий должность заправщика. Указываются его ФИО. В заголовке ведомости указывается автобаза, которой принадлежит автомобиль и гараж. У каждой автобазы может быть несколько гаражей, расположенных по различным адресам. Ведомости формируются отдельно для каждого гаража заправщиком гаража.</p>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Для каждой автобазы указать количество закреплённых за ней автомобилей.</li>
+<li>Вывести список водителей, заправлявшихся в те же дни, что и заданный водитель.</li>
+<li>Для каждого рейса вывести общий объём топлива в литрах и килограммах в заданный промежуток времени.</li>
+<li>Вывести общий объём отпущенного топлива на предприятии по каждому виду в заданный промежуток времени.</li>
+<li>Для заданного водителя вывести информацию о всех его заправках с указанием номеров путевых листов и общим объёмом отпущенных ГСМ.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором для каждой автобазы указывается список раздаточных ведомостей с указанием количества автомобилей, количества и стоимости отпущенного топлива по каждому типу топлива и автобазе, общей стоимости топлива по предприятию.</p>
+</details>
+<details class="note">
+<summary>Вариант 18 — Страхование</summary>
+<p>Создать программную систему, предназначенную для управления договорами страхования с физическими лицами и юридическими организациями.</p>
+<p>Страховая организация заключает договоры. Для организации оформляется коллективный договор, в котором перечислены страхуемые сотрудники: ФИО, возраст, категория риска (первая, вторая, высшая и т.п.). О предприятии хранится следующая информация: код, полное наименование, краткое наименование, адрес, банковские реквизиты (номер банка), специализация предприятия (медицинское учреждение, автотранспортное предприятие, учебное заведение и т.п.). В заключаемом коллективном договоре указывается дата заключения, срок договора (начало и конец действия договора), сумма выплат по каждой категории сотрудников, выплаты по страховым случаям. Выплаты зависят от категории сотрудника. Необходимо также хранить информацию о страховом агенте, заключившем договор (ФИО, паспортные данные, контактные данные). Каждый агент может заключить много договоров, в каждом договоре может быть оформлено несколько сотрудников. С физическим лицом заключается индивидуальный договор. Каждый конкретный договор может быть заключён только одним агентом.</p>
+<p>При возникновении страхового случая необходима информация о его дате, причине, решении о выплате страховой суммы и размере выплаты.</p>
+<p>Директор компании должен иметь возможность принять и уволить страхового агента. Поэтому должна сохраняться информация о заключённых с ними трудовых договорах.</p>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Для заданной организации вывести список других организаций, застрахованных теми же агентами, что и заданная, для действующих договоров.</li>
+<li>Для каждого агента вывести количество заключённых им договоров каждого типа за определённый период времени.</li>
+<li>Для заданной персоны вывести список застрахованных сотрудников в одном коллективном договоре для действующих коллективных договоров.</li>
+<li>Вывести общую сумму выплат по каждому типу договоров при возникших страховых случаях за заданный период времени.</li>
+<li>Для каждого юридического лица вывести реквизиты договора и общую сумму выплат по всем категориям сотрудников.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором отражается информация о количестве действующих заключённых договоров каждого типа для всех работающих страховых агентов, общей страховой сумме по каждому типу и агенту, общем количестве и общей страховой сумме по фирме.</p>
+</details>
+<details class="note">
+<summary>Вариант 19 — Зоопарк</summary>
+<p>Создать программную систему, предназначенную для учёта животных, птиц, рептилий (далее по тексту — животных) в зоопарке.</p>
+<p>Каждому новому питомцу зоопарка присваивается уникальный номер, имя. Необходимо также хранить дату рождения, пол. О птицах дополнительно необходимо хранить сведения о месте зимовки (если такое существует — код, название страны, дата улёта, дата прилёта), для рептилий необходимо хранить сведения о его нормальной температуре, сроки зимней спячки. Каждому питомцу назначается рацион кормления, который характеризуется номером, названием, типом (детский, диетический, усиленный и т.п.). Каждый тип рациона может содержать несколько рационов, отличающихся по содержанию. Рацион может со временем меняться. Необходимо знать зону обитания животного (название, местоположение (материк, страна), характеристика). Каждое животное относится к одной зоне обитания.</p>
+<p>Животное может быть собственностью зоопарка или взято в аренду. Тогда необходима информация о зоопарке-владельце, сроках и стоимости аренды. Зоопарк также может предоставлять животных в аренду другим зоопаркам. Если животное стало собственностью зоопарка в результате покупки, то нужно знать дату поступления в зоопарк и организацию-продавца.</p>
+<p>Территория зоопарка разделена на отделы (грызуны, хищники, птицы и т.д.). Каждое животное размещается в отделе в определённом вольере. В некоторых вольерах могут размещаться одновременно несколько животных. Такие вольеры называются «коммунальными квартирами». Животных могут пересаживать из вольера в вольер в одном отделе. Несколько вольеров могут размещаться в одном здании («летнем» или «зимнем»). Каждое здание закреплено за одним отделом. Вольеры могут быть изолированными. Вольеры могут иметь дополнительные параметры (наличие бассейна, дополнительное оборудование, внутреннее помещение и т.д.).</p>
+<p>Необходимо хранить информацию о том, к какому смотрителю на текущий момент прикреплён питомец. За каждым животным закреплены несколько смотрителей, а каждый смотритель одновременно может обслуживать нескольких животных.</p>
+<p>В зоопарке есть ветеринары, которые закреплены за животными. Каждый сотрудник имеет табельный номер, ФИО, дату рождения. Каждый ветеринар может обслуживать несколько животных, и каждое животное может обслуживаться несколькими ветеринарами.</p>
+<p>Необходимо знать номер телефона и электронную почту (при наличии) сотрудников.</p>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Для каждого отдела зоопарка вывести общее количество животных в отделе.</li>
+<li>Вывести список всех животных, размещающихся в «коммунальных квартирах».</li>
+<li>Для заданного животного вывести список животных, размещённых в том же здании, что и это животное.</li>
+<li>Вывести список пустых вольеров.</li>
+<li>Для каждого из зоопарков, предоставивших животных в аренду, вывести общее количество животных в аренде и общую стоимость.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором отражается информация о животных, предоставленных в аренду другим зоопаркам (общее количество по видам (хищники, птицы и т.д.), общая стоимость по виду, общая стоимость аренды по каждому зоопарку) и общая стоимость и количество по всем зоопаркам.</p>
+</details>
+<details class="note">
+<summary>Вариант 20 — Благоустройство парков</summary>
+<p>Создать программную систему, предназначенную для предприятия по благоустройству парков.</p>
+<p>Предприятие оказывает такие виды услуг, как: формирование ландшафтов, насаждение парков, озеленение улиц и скверов. Фирма имеет название, юридический адрес, код по ЕГРЮЛ.</p>
+<p>Объект может обслуживаться предприятием или нет. Для обслуживаемого объекта необходимо знать реквизиты договора предприятия со сторонней организацией.</p>
+<p>У объекта может быть несколько декораторов. О декораторах парка необходимо хранить информацию о ФИО, телефоне, адресе, образовании, названии законченного учебного заведения, категории (высшая, первая, без категории).</p>
+<p>Каждый обслуживаемый объект делится на зоны. Каждому высаживаемому растению присваивается уникальный номер в пределах зоны. Необходимо хранить дату высадки растения и возраст растения. Растение может быть высажено в многолетнем возрасте. Каждое растение относится к какому-либо одному виду и жизненной форме (дерево, кустарник, лиана и т.д.), характеризуется временем возможной высадки в грунт, временем цветения, особыми характеристиками. Режим полива каждого растения зависит от возраста растения и его вида. Каждый полив характеризуется днём (каждый день, один раз в неделю и т.п.), временем полива, нормой воды в литрах в зависимости от сезона. Насаждения поливаются максимум один раз в день.</p>
+<p>Необходимо иметь информацию о сотрудниках, обслуживающих объект, которые ухаживают за насаждениями (ФИО, телефон, адрес). Каждый служитель закрепляется за насаждением по рабочему графику (дата). На каждую дату закреплён за насаждением только один сотрудник.</p>
+<p>Перечень возможных запросов:</p>
+<ol>
+<li>Вывести информацию о количестве обслуживаемых и необслуживаемых объектов.</li>
+<li>Для каждого сотрудника вывести количество объектов, которые он обслуживает.</li>
+<li>Для заданного сотрудника вывести список сотрудников, работающих на тех же объектах, что и заданный.</li>
+<li>Найти самый популярный по количеству высаженных единиц вид растения на обслуживаемых объектах.</li>
+<li>Для каждого сотрудника вывести количество обслуживаемых растений на каждом объекте в заданный период времени.</li>
+</ol>
+<p>Необходимо предусмотреть возможность получения отчёта, в котором отражается информация об обслуживаемых растениях по жизненным формам и видам по каждому объекту с указанием их общего количества по видам, по объекту и суммарно по всем объектам.</p>
+</details>
+</details>
+<hr>
+<h2 id="_4">Требования к работе<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<p>Для получения максимального балла должны быть выполнены следующе требования:</p>
+<div class="admonition warning">
+<p class="admonition-title">Обязательно прочитайте</p>
+<p><strong>Практика по запросам.</strong> Параллельно с лабораторной работой необходимо выполнить практическую работу <a href="../practice1/">3.1</a>. Защита этой практики на занятии не требуется, однако результаты будут проверены. Особое внимание следует уделить параметру <code>related_name</code>, построению запросов с его использованием и принципам работы связей «многие-ко-многим» (m2m) в Django.</p>
+<p><strong>Согласование схемы данных.</strong> Приступать к реализации лабораторной работы можно только после согласования схемы базы данных с преподавателем.</p>
+<p><strong>CRUD-операции и вложенные объекты.</strong> Необходимо реализовать все CRUD-операции, требуемые логикой приложения. Отдельно должны быть реализованы как минимум по одному GET-запросу, возвращающему вложенные объекты для связей «один ко многим» и «многие ко многим».</p>
+<p><strong>Аналитические запросы.</strong> Необходимо реализовать запросы с аналитикой, перечисленные в в конце выбранного варианта задания. При выборе индивидуальной темы нужно самостоятельно сформулировать 3–4 агрегационных запроса.</p>
+</div>
+<hr>
+<h2 id="_5">Сдача<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
+<h3 id="1">Этап 1<a class="headerlink" href="#1" title="Permanent link">¶</a></h3>
+<p>Полученную программу поместить в папку репозитория:
+</p><div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>students/группа/laboratory_works/фамилия_имя/laboratory_work_3
+</span></code></pre></div><p></p>
+<p>Сделать страницу документации по работе в MkDocs по всем работам. Описать в документации модель данных, важные блоки кода, эндпоинты. В репозиторий также необходимо добавить файл <code>.gitignore</code>.</p>
+<h3 id="2">Этап 2<a class="headerlink" href="#2" title="Permanent link">¶</a></h3>
+<p>Работу необходимо защитить лично.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.follow", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
