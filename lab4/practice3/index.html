@@ -73,7 +73,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#43-cors" class="md-skip">
+        <a href="#43-cors-cross-origin-resource-sharing" class="md-skip">
           Перейти к содержанию
         </a>
       
@@ -1005,10 +1005,82 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Введение
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-cross-origin-resource-sharing-cors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Cross-Origin Resource Sharing (CORS)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Cross-Origin Resource Sharing (CORS)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Обзор функциональности
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Обрабатываемые запросы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cors-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Настройка CORS в Django REST Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Проверка
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Цель
+        Полезные материалы
       
     </span>
   </a>
@@ -1058,10 +1130,82 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Введение
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-cross-origin-resource-sharing-cors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Cross-Origin Resource Sharing (CORS)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Cross-Origin Resource Sharing (CORS)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Обзор функциональности
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Обрабатываемые запросы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cors-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Настройка CORS в Django REST Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Проверка
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Цель
+        Полезные материалы
       
     </span>
   </a>
@@ -1085,15 +1229,122 @@
 
 
 
-<h1 id="43-cors">Практика 4.3 — Настройка CORS<a class="headerlink" href="#43-cors" title="Permanent link">¶</a></h1>
-<div class="admonition info">
-<p class="admonition-title">Содержимое будет добавлено</p>
-<p>Этот раздел заполняется итеративно.</p>
+<h1 id="43-cors-cross-origin-resource-sharing">Практика 4.3 — Настройка CORS (Cross-origin resource sharing)<a class="headerlink" href="#43-cors-cross-origin-resource-sharing" title="Permanent link">¶</a></h1>
+<p><strong>Цель:</strong> получить практические навыки настройки CORS.</p>
+<p><a href="https://docs.google.com/document/d/1diaE5abmxSYEpLCwAp-or9c_h11-wR8ZSGQl3_b0nsc/edit">Оригинальная практика 4.3</a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Актуализация оригинала</p>
+<p>Восстановлены введение, теория, примеры HTTP и две оригинальные иллюстрации. В оригинале заголовок ошибочно содержит номер 4.1. Устаревшие <code>MIDDLEWARE_CLASSES</code>, <code>CORS_ORIGIN_ALLOW_ALL</code>, <code>CORS_ORIGIN_WHITELIST</code> и ошибочный <code>http//:</code> заменены актуальными настройками. Уточнены условия preflight и роль CORS.</p>
 </div>
-<!-- Источник: https://docs.google.com/document/d/1diaE5abmxSYEpLCwAp-or9c_h11-wR8ZSGQl3_b0nsc -->
-
-<h2 id="_1">Цель<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
-<p>Получить практические навыки настройки CORS (Cross-Origin Resource Sharing).</p>
+<h2 id="1">1. Введение<a class="headerlink" href="#1" title="Permanent link">¶</a></h2>
+<p>Многие фронтенд-разработчики, впервые столкнувшиеся с подобной ошибкой, тратят много времени на ее исправление:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Access to XMLHttpRequest at 'XXXX' from origin 'YYYY' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource..
+</span></code></pre></div>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/cors-1.png" data-desc-position="bottom"><img alt="Ошибка CORS в консоли браузера" src="../images/cors-1.png"></a></p>
+<p>Далее рассказано, что это за ошибка, почему она возникает и как настроить Django REST framework, чтобы этой ошибки не было.</p>
+<h2 id="2-cross-origin-resource-sharing-cors">2. Cross-Origin Resource Sharing (<a href="https://developer.mozilla.org/ru/docs/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C/CORS">CORS</a>)<a class="headerlink" href="#2-cross-origin-resource-sharing-cors" title="Permanent link">¶</a></h2>
+<p>Cross-Origin Resource Sharing (CORS) — механизм, использующий дополнительные HTTP-заголовки, чтобы дать возможность <a href="https://developer.mozilla.org/ru/docs/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C/User_agent">агенту пользователя</a> получать разрешения на доступ к выбранным ресурсам с сервера на источнике (домене), отличном от того, который сайт использует в данный момент. Говорят, что агент пользователя делает запрос с другого источника (cross-origin HTTP request), если источник текущего документа отличается от запрашиваемого ресурса схемой, хостом или портом.</p>
+<p>Пример cross-origin запроса: HTML-страница, обслуживаемая сервером с <code>http://domain-a.com</code>, запрашивает <code>&lt;img src="http://domain-b.com/image.jpg"&gt;</code>. Загрузка картинки в <code>&lt;img&gt;</code> обычно разрешена без CORS; чтение её пикселей через canvas требует разрешения сервера. Сегодня многие страницы загружают ресурсы вроде CSS-стилей, изображений и скриптов с разных доменов, соответствующих разным сетям доставки контента (Content delivery networks, CDNs).</p>
+<p>В целях безопасности браузеры ограничивают cross-origin запросы, инициируемые скриптами. Например, <a href="https://developer.mozilla.org/ru/docs/Web/API/XMLHttpRequest">XMLHttpRequest</a> и <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API">Fetch API</a> следуют политике одного источника (<a href="https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy">same-origin policy</a>). Это значит, что web-приложения, использующие такие API, могут запрашивать HTTP-ресурсы только с того домена, с которого были загружены, пока не будут использованы CORS-заголовки.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/cors-2.png" data-desc-position="bottom"><img alt="Схема междоменных запросов" src="../images/cors-2.png"></a></p>
+<p>Механизм CORS позволяет браузеру читать разрешённые сервером ответы из другого источника. Он применяется, в частности, в XMLHttpRequest и Fetch. Сам CORS не шифрует соединение: защиту транспорта обеспечивает HTTPS. Ограничения браузера не заменяют аутентификацию и серверную проверку прав.</p>
+<h3 id="21">2.1 Обзор функциональности<a class="headerlink" href="#21" title="Permanent link">¶</a></h3>
+<p>Стандарт работает с помощью HTTP-заголовков, которыми сервер описывает источники, имеющие право читать ответ из браузера. Для запросов, выходящих за условия простого запроса, браузер сначала отправляет OPTIONS (preflight), проверяет разрешённые методы и заголовки и только затем выполняет основной запрос. Сервер также может разрешить передачу credentials (cookies и HTTP-аутентификации). Не каждый изменяющий запрос вызывает preflight: простой POST может быть отправлен сразу.</p>
+<h2 id="3">3. Обрабатываемые запросы<a class="headerlink" href="#3" title="Permanent link">¶</a></h2>
+<p>Стандарт различает запросы без предварительной проверки («простые») и запросы с preflight. Для простого запроса метод — HEAD, GET или POST. Заголовки, задаваемые приложением, должны удовлетворять условиям CORS-safelisted:</p>
+<ul>
+<li><code>Accept</code>;</li>
+<li><code>Accept-Language</code>;</li>
+<li><code>Content-Language</code>;</li>
+<li><code>Content-Type</code> с MIME-типом <code>application/x-www-form-urlencoded</code>, <code>multipart/form-data</code> или <code>text/plain</code>;</li>
+<li><code>Range</code> с одним диапазоном байтов.</li>
+</ul>
+<p>Для значений и длины заголовков также действуют <a href="https://developer.mozilla.org/en-US/docs/Glossary/CORS-safelisted_request_header">ограничения CORS-safelisted request headers</a>. Указанный в старом оригинале <code>Last-Event-ID</code> не входит в этот общий список. Автоматически добавляемые браузером заголовки рассматриваются отдельно.</p>
+<p>Если запрос удовлетворяет этим критериям, можно отсылать Ajax-запрос к другому домену из любого современного браузера. При этом браузер добавит заголовок Origin с адресом страницы, откуда инициирован запрос. Подделать заголовок скриптом не удастся.</p>
+<p>Сервер, получив на обработку подобный запрос, может проверить <code>Origin</code> и решить, разрешать ли браузеру чтение ответа. Заголовок ответа Access-Control-Allow-Origin регулирует, с какого домена разрешено запрашивать данные. Значение может быть конкретным origin или <code>*</code>, если разрешено всем. Для запросов с credentials нельзя использовать <code>*</code>: нужны конкретный origin и <code>Access-Control-Allow-Credentials: true</code>. Даже без разрешения CORS простой запрос может достичь сервера и изменить данные, поэтому необходимы обычные проверки прав и, при работе с cookies, защита от CSRF.</p>
+<p>Пример CORS-запроса:</p>
+<div class="language-http highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nf">POST</span> <span class="nn">/foo/bar</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="na">Origin</span><span class="o">:</span> <span class="l">http://foreign.com</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="na">Host</span><span class="o">:</span> <span class="l">test.com</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="na">Content-Type</span><span class="o">:</span> <span class="l">text/plain</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>example
+</span></code></pre></div>
+<p>и ответа с разрешением на получение данных:</p>
+<div class="language-http highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span> <span class="m">200</span> <span class="ne">OK</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="na">Access-Control-Allow-Origin</span><span class="o">:</span> <span class="l">http://foreign.com</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="na">Content-Type</span><span class="o">:</span> <span class="l">text/html; charset=utf-8</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Welldone<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<p>При взаимодействии с API часто используется JSON. Если <strong>в запросе</strong> задан <code>Content-Type: application/json</code>, он не удовлетворяет условиям простого запроса и требует preflight. Тип ответа <code>application/json</code> сам по себе preflight не вызывает: обычный GET может вернуть JSON без предварительного OPTIONS.</p>
+<p>Сложные запросы проходят в два этапа. Сначала браузер делает запрос по тому же URL, но методом OPTIONS. Сервер должен ответить: какими другими методами и дополнительными заголовками (помимо стандартных) можно обращаться к этому урлу. И только получив разрешение, браузер сделает запрос на основной URL.</p>
+<p>Браузер может кэшировать разрешение на время, заданное <code>Access-Control-Max-Age</code>. Для методов, требующих preflight, если разрешили только методы GET и POST, то PUT и DELETE не сработают. Аналогично с заголовками: <code>Access-Control-Allow-Headers</code> разрешает перечисленные дополнительные заголовки, но не обязывает отправлять каждый из них. Заголовки из safelist по-прежнему допускаются.</p>
+<p>Пример сложного запроса:</p>
+<div class="language-http highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nf">OPTIONS</span> <span class="nn">/cors</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="na">Origin</span><span class="o">:</span> <span class="l">http://api.bob.com</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="na">Access-Control-Request-Method</span><span class="o">:</span> <span class="l">PUT</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="na">Access-Control-Request-Headers</span><span class="o">:</span> <span class="l">X-Custom-Header</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="na">Host</span><span class="o">:</span> <span class="l">api.alice.com</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="na">Accept-Language</span><span class="o">:</span> <span class="l">en-US</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="na">Connection</span><span class="o">:</span> <span class="l">keep-alive</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="na">User-Agent</span><span class="o">:</span> <span class="l">Mozilla/5.0...</span>
+</span></code></pre></div>
+<p>Клиент хотел отправить Ajax-запрос методом PUT на URL <a href="http://api.alice.com/cors">http://api.alice.com/cors</a> с сайта <a href="http://api.bob.com/">http://api.bob.com</a>. Поскольку это сложный запрос, браузер запросил разрешение: “хочу сделать PUT на этот URL с особым заголовком X-Custom-Header”. Сервер ответил:</p>
+<div class="language-http highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span> <span class="m">200</span> <span class="ne">OK</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="na">Access-Control-Allow-Origin</span><span class="o">:</span> <span class="l">http://api.bob.com</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="na">Access-Control-Allow-Methods</span><span class="o">:</span> <span class="l">GET, POST, PUT</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="na">Access-Control-Allow-Headers</span><span class="o">:</span> <span class="l">X-Custom-Header</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="na">Content-Type</span><span class="o">:</span> <span class="l">text/html; charset=utf-8</span>
+</span></code></pre></div>
+<p>Таким образом, разрешено использовать методы GET, POST, PUT с заголовком X-Custom-Header. Это подходит под критерии первоначального запроса. Браузер делает второй запрос по реальному URL-адресу.</p>
+<p>Первая стадия, когда делается запрос OPTIONS, официально называется preflight request. Необходимо отметить, что такое взаимодействие весьма прозрачно отражается в браузере. Например, в консоли разработчика в Хроме видны оба запроса со всеми заголовками.</p>
+<h2 id="4-cors-django-rest-framework">4. Настройка CORS в Django REST Framework<a class="headerlink" href="#4-cors-django-rest-framework" title="Permanent link">¶</a></h2>
+<p>Установите пакет в окружение серверной части ЛР3:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>pip<span class="w"> </span>install<span class="w"> </span>django-cors-headers
+</span></code></pre></div>
+<p>В <code>settings.py</code> добавьте приложение:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">INSTALLED_APPS</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>    <span class="c1"># ...</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>    <span class="s2">"corsheaders"</span><span class="p">,</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="p">]</span>
+</span></code></pre></div>
+<p>В существующий список middleware добавьте CorsMiddleware как можно выше, в частности до CommonMiddleware:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">MIDDLEWARE</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="s2">"corsheaders.middleware.CorsMiddleware"</span><span class="p">,</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="c1"># ... остальные существующие middleware ...</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="s2">"django.middleware.common.CommonMiddleware"</span><span class="p">,</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>    <span class="c1"># ...</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="p">]</span>
+</span></code></pre></div>
+<p>Не удаляйте остальные middleware и не добавляйте CommonMiddleware повторно.</p>
+<p>Разрешите origin клиента:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">CORS_ALLOWED_ORIGINS</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="s2">"http://localhost:5173"</span><span class="p">,</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="p">]</span>
+</span></code></pre></div>
+<p>Используйте фактический адрес из терминала Vite. Если клиент открывается через 127.0.0.1 вместо localhost, это другой origin.</p>
+<div class="admonition warning">
+<p class="admonition-title">Безопасность</p>
+<p>Не включайте CORS_ALLOW_ALL_ORIGINS без необходимости. CORS не заменяет аутентификацию и проверку прав доступа. CSRF — отдельный механизм; при использовании сессионной аутентификации и cookies необходимо отдельно настроить CSRF и передачу credentials.</p>
+</div>
+<h2 id="5">5. Проверка<a class="headerlink" href="#5" title="Permanent link">¶</a></h2>
+<ol>
+<li>Запустите Django и Vue.</li>
+<li>Откройте приложение Vue в браузере.</li>
+<li>Выполните запрос к эндпоинту своего API.</li>
+<li>В инструментах разработчика (Network) проверьте HTTP-статус, заголовок Access-Control-Allow-Origin и, если присутствует, ответ на OPTIONS.</li>
+<li>Убедитесь, что приложение получает и отображает данные.</li>
+</ol>
+<p>Если сервер возвращает 401 или 403, проверьте схему авторизации и права доступа. Если запрос не достигает сервера, проверьте URL и доступность Django.</p>
+<p>Для локального профиля из <a href="../practice2/">практики 4.2</a> меняйте <code>practice_settings.py</code>; для собственного backend ЛР3 — его <code>settings.py</code>.</p>
+<p>В Network проверьте отдельно GET списка и JSON POST создания: для последнего браузер отправляет OPTIONS, если разрешение ещё не кэшировано. После успешного preflight в ответе POST также должен присутствовать <code>Access-Control-Allow-Origin</code>.</p>
+<p>Дополнительный вариант из оригинала — <code>CORS_ALLOW_ALL_ORIGINS = True</code>: он разрешает все источники и не нужен для приведённого локального сценария. Если в старом проекте уже есть <code>CORS_ORIGIN_ALLOW_ALL = True</code> или <code>CORS_ALLOW_ALL_ORIGINS = True</code>, удалите эту настройку либо установите <code>False</code>, прежде чем ограничивать доступ через <code>CORS_ALLOWED_ORIGINS</code>.</p>
+<h2 id="_1">Полезные материалы<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://github.com/adamchainz/django-cors-headers#configuration">django-cors-headers</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS">MDN: CORS</a></li>
+</ul>
 
 
 
